@@ -5,6 +5,7 @@ public class Main {
         Box<Apple> apples = Box.applesBox();
         apples.add(new Apple());
         apples.add(new Apple());
+        apples.add(new Apple());
 
         Box<Orange> oranges = Box.orangesBox();
         oranges.add(new Orange());
